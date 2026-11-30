@@ -11,6 +11,8 @@ import review7 from "../assets/review-7.png"
 import review8 from "../assets/review-8.png"
 import review9 from "../assets/review-9.png"
 import review10 from "../assets/review-10.png"
+import review11 from "../assets/review-11.png"
+import review12 from "../assets/review-12.png"
 
 
 const reviews = [
@@ -82,6 +84,20 @@ const reviews = [
     name: "Leonard Luca",
     avatar: review10,
     content: "The one true feature that stopped me from migrating from ChatGPT to Gemini was the lack of ergonomics. this addon solved all my problems. Its intuitive and esthetically non-intrusive. If only I had this for the phone app...",
+    rating: 5,
+  },
+  {
+    id: 11,
+    name: "Jermaine Lo",
+    avatar: review11,
+    content: "It was very easy to use, and the 4 level sub folders function basically made it like google drive for my gemini chats. Tks so much for making it!!",
+    rating: 5,
+  },
+  {
+    id: 12,
+    name: "Matthew Taylor",
+    avatar: review12,
+    content: "This extension completely changed how I use Gemini. Being able to organize chats into folders instead of scrolling through a huge list saves so much time. The interface feels like it belongs in Gemini itself.",
     rating: 5,
   },
 ]

@@ -130,7 +130,8 @@ function PricingSection() {
           Simple, Transparent Pricing
         </h2>
         <p className="alt-text text-center mb-5 text-sm">
-          <strong>All payments are made through Lemon Squeezy!</strong>
+          <strong>All payments are currently made through Lemon Squeezy!</strong>
+          <br />As of January 2027, Fast Folders will be moving to Stripe Managed Payments.
         </p>
         <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4 justify-center items-center max-w-4xl mx-auto">
           <PricingCard
